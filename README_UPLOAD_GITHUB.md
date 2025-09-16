@@ -29,7 +29,7 @@ git remote add origin <your-github-repo-url>
 
 例如：
 ```bash
-git remote add origin https://github.com/your-username/chatweb.git
+git remote add origin https://github.com/biog1234/chatweb.git
 ```
 
 ## 步骤3：添加文件并提交
